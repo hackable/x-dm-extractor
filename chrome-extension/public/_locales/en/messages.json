@@ -1,0 +1,10 @@
+{
+  "extensionName": {
+    "message": "X DM Extractor",
+    "description": "Name of the extension"
+  },
+  "extensionDescription": {
+    "message": "Extract and export X (Twitter) DMs with LinkedIn enrichment",
+    "description": "Description of the extension"
+  }
+}

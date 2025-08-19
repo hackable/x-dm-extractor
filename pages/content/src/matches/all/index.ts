@@ -1,5 +1,4 @@
-import { sampleFunction } from '@src/sample-function';
-
 console.log('[CEB] All content script loaded');
 
-void sampleFunction();
+// Placeholder for all-pages content script
+// This runs on all pages but doesn't do anything specific
